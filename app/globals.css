@@ -5,18 +5,21 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --font-sans: var(--font-sans);
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-square-peg), cursive;
 
-  --color-tw-blue: #1178bb;
+  --color-tw-blue: #1379bb;
   --color-tw-blue-2: #2490c0;
-  --color-tw-teal: #14a79f;
+  --color-tw-teal: #15a79f;
   --color-tw-teal-2: #23a7ae;
-  --color-tw-surface-left: #2587bf;
-  --color-tw-surface-right: #22a7b0;
+  --color-tw-surface-left: #1379bb;
+  --color-tw-surface-right: #15a79f;
   --color-tw-white: #ffffff;
   --color-tw-black: #000000;
   --color-tw-muted: rgb(255 255 255 / 0.82);
   --color-tw-line: rgb(139 232 255 / 0.64);
+  /* Figma Tunewave Website — body copy on white (e.g. Music Distribution `0:24579`) */
+  --color-tw-copy-blue: #3165d6;
 
   --color-background: var(--color-tw-surface-left);
   --color-foreground: var(--color-tw-white);
@@ -107,7 +110,6 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  color: var(--color-tw-white);
   font-family: var(--font-sans);
 }
 
@@ -160,9 +162,239 @@ img {
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    background: linear-gradient(
+      90deg,
+      var(--color-tw-surface-left),
+      var(--color-tw-surface-right)
+    );
+    color: var(--color-tw-white);
   }
   html {
     @apply font-sans;
+  }
+}
+
+/*
+  Figma source of truth: `get_node` on `0:1312` (HomePage header, Frame 1000006570)
+  - Header background: #ffffff
+  - Nav text: #000000, Poppins 18 Regular; Home active: Medium with ellipse fill #d9d9d9
+  - Primary CTA login button: 150x40, fill #13a89e, border stroke #1178bb, radius 25/50 pill, text #ffffff 17 Semibold
+*/
+@layer components {
+  .nav-shell {
+    max-width: none;
+    background-image: url("/figma/navbar-curve.svg");
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size:cover;
+    padding-bottom: 40px;
+  }
+
+  .nav-pill {
+    @apply inline-flex h-12 items-center justify-center gap-1 rounded-full px-5 py-[15px] text-[18px] font-normal leading-[18px] transition-colors;
+    @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900/30;
+    position: relative;
+    border: 0;
+    color: #000000;
+  }
+
+  .nav-pill--idle {
+    color: #000000;
+    background-color: transparent;
+  }
+
+  .nav-pill--idle:link,
+  .nav-pill--idle:visited,
+  .nav-pill--idle:active {
+    color: #000000 !important;
+  }
+
+  .nav-pill--idle:hover {
+    color: #1178bb !important;
+    background-color: transparent;
+  }
+
+  .nav-pill--active {
+    background-color: transparent;
+    font-weight: 500;
+    color: #1178bb !important;
+  }
+
+  .nav-pill--active:link,
+  .nav-pill--active:visited,
+  .nav-pill--active:active,
+  .nav-pill--active:hover {
+    color: #1178bb !important;
+  }
+
+  .nav-pill--active::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("/figma/nav-selected-sketch.svg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    pointer-events: none;
+  }
+
+  .nav-login {
+    @apply inline-flex h-12 w-[88px] shrink-0 items-center justify-center rounded-full px-5 py-[15px] text-[18px] font-normal leading-[18px] transition-colors;
+    @apply hover:bg-neutral-100/80 active:bg-neutral-200/70;
+    @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900/30;
+    border: 2px solid transparent;
+    background-color: transparent;
+    color: #000000;
+  }
+
+  .nav-cta {
+    @apply inline-flex w-[150px] justify-center p-0 text-[17px] font-semibold text-white transition-colors;
+    position: relative;
+    height: 50px;
+    align-items: flex-start;
+    color: var(--nav-cta-text, #ffffff);
+    cursor: pointer;
+  }
+
+  .nav-cta > span {
+    position: relative;
+    z-index: 1;
+    margin-top: 10px;
+    display: inline-flex;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    line-height: 40px;
+    transition: transform 200ms ease;
+  }
+
+  .nav-cta::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 10px;
+    width: 150px;
+    height: 40px;
+    border-radius: 50px;
+    background-color: var(--nav-cta-fill, #13a89e);
+    pointer-events: none;
+    transition: transform 200ms ease, filter 200ms ease;
+  }
+
+  .nav-cta::after {
+    content: "";
+    position: absolute;
+    left: -3px;
+    top: 6px;
+    width: 150px;
+    height: 40px;
+    border-radius: 25px;
+    border: 3px solid var(--nav-cta-border, #1178bb);
+    pointer-events: none;
+    transition: transform 200ms ease;
+  }
+
+  .nav-cta:hover > span,
+  .nav-cta:hover::before,
+  .nav-cta:hover::after {
+    transform: translateY(-2px);
+  }
+
+  .nav-cta:hover::before {
+    filter: brightness(0.96);
+  }
+
+  .hero-cta {
+    position: relative;
+    display: inline-flex;
+    height: 61px;
+    width: 200px;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 10px;
+  }
+
+  .hero-cta__surface {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    height: 50px;
+    width: 200px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    background-color: var(--nav-cta-fill, #ffffff);
+    color: var(--nav-cta-text, #13a89e);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 50px;
+  }
+
+  .hero-cta__border {
+    pointer-events: none;
+    position: absolute;
+    left: -3px;
+    top: 5px;
+    height: 50px;
+    width: 200px;
+    border-radius: 25px;
+    border: 1px solid var(--nav-cta-border, #1379bb);
+  }
+
+  .figma-display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: 0;
+  }
+
+  .platform-row-fade {
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      rgb(0 0 0 / 0.5) 8%,
+      rgb(0 0 0 / 1) 16%,
+      rgb(0 0 0 / 1) 84%,
+      rgb(0 0 0 / 0.5) 92%,
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      rgb(0 0 0 / 0.5) 8%,
+      rgb(0 0 0 / 1) 16%,
+      rgb(0 0 0 / 1) 84%,
+      rgb(0 0 0 / 0.5) 92%,
+      transparent 100%
+    );
+  }
+
+  .platform-marquee {
+    overflow: hidden;
+    width: 100%;
+  }
+
+  .platform-marquee__track {
+    display: flex;
+    width: max-content;
+    animation: platform-marquee-scroll 28s linear infinite;
+  }
+
+  .platform-marquee__track--reverse {
+    animation-direction: reverse;
+  }
+
+  @keyframes platform-marquee-scroll {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .platform-marquee__track {
+      animation: none;
+    }
   }
 }

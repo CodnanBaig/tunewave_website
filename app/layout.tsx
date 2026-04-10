@@ -1,11 +1,19 @@
 import type { Metadata } from "next";
-import { Geist } from "next/font/google";
+import { Poppins, Square_Peg } from "next/font/google";
 
 import "./globals.css";
 
-const geistSans = Geist({
+const poppins = Poppins({
   subsets: ["latin"],
-  variable: "--font-geist-sans",
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-poppins",
+  display: "swap",
+});
+
+const squarePeg = Square_Peg({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-square-peg",
   display: "swap",
 });
 
@@ -24,7 +32,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={geistSans.variable}>
+    <html lang="en" className={`${poppins.variable} ${squarePeg.variable}`}>
       <body className="min-h-screen antialiased">{children}</body>
     </html>
   );
