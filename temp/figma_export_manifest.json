@@ -1,0 +1,817 @@
+{
+  "count": 116,
+  "items": [
+    {
+      "nodeId": "0:652",
+      "name": "variant=1,:hover=true",
+      "outputPath": "public/figma/exported/variant1-hovertrue.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:669",
+      "name": "variant=1,:hover=false",
+      "outputPath": "public/figma/exported/variant1-hoverfalse.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:671",
+      "name": "variant=2,:hover=true",
+      "outputPath": "public/figma/exported/variant2-hovertrue.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:678",
+      "name": "variant=2,:hover=false",
+      "outputPath": "public/figma/exported/variant2-hoverfalse.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:680",
+      "name": "HomePage",
+      "outputPath": "public/figma/exported/homepage.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:681",
+      "name": "Main",
+      "outputPath": "public/figma/exported/main.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:686",
+      "name": "Blur",
+      "outputPath": "public/figma/exported/blur.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:690",
+      "name": "__lottie_element_2",
+      "outputPath": "public/figma/exported/__lottie_element_2.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:693",
+      "name": "Layer_1-2",
+      "outputPath": "public/figma/exported/layer_1-2.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:855",
+      "name": "Region - Image Carousel",
+      "outputPath": "public/figma/exported/region-image-carousel.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:857",
+      "name": "Group - 6 / 11:margin",
+      "outputPath": "public/figma/exported/group-6-11-margin.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:858",
+      "name": "Group - 7 / 11:margin",
+      "outputPath": "public/figma/exported/group-7-11-margin.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:859",
+      "name": "Group - 8 / 11:margin",
+      "outputPath": "public/figma/exported/group-8-11-margin.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:860",
+      "name": "Group - 9 / 11:margin",
+      "outputPath": "public/figma/exported/group-9-11-margin.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:861",
+      "name": "Group - 10 / 11:margin",
+      "outputPath": "public/figma/exported/group-10-11-margin.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:862",
+      "name": "Group - 11 / 11:margin",
+      "outputPath": "public/figma/exported/group-11-11-margin.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:863",
+      "name": "Group - 1 / 11:margin",
+      "outputPath": "public/figma/exported/group-1-11-margin.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:864",
+      "name": "Group - 2 / 11:margin",
+      "outputPath": "public/figma/exported/group-2-11-margin.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:865",
+      "name": "Group - 3 / 11:margin",
+      "outputPath": "public/figma/exported/group-3-11-margin.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:866",
+      "name": "Group - 4 / 11:margin",
+      "outputPath": "public/figma/exported/group-4-11-margin.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:867",
+      "name": "Group - 4 / 11",
+      "outputPath": "public/figma/exported/group-4-11.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:869",
+      "name": "SoundCloud",
+      "outputPath": "public/figma/exported/soundcloud.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:870",
+      "name": "Group - 5 / 11:margin",
+      "outputPath": "public/figma/exported/group-5-11-margin.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:871",
+      "name": "Group - 5 / 11",
+      "outputPath": "public/figma/exported/group-5-11.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:873",
+      "name": "Spotify",
+      "outputPath": "public/figma/exported/spotify.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:875",
+      "name": "Group - 6 / 11",
+      "outputPath": "public/figma/exported/group-6-11.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:877",
+      "name": "TikTok Music",
+      "outputPath": "public/figma/exported/tiktok-music.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:879",
+      "name": "Group - 7 / 11",
+      "outputPath": "public/figma/exported/group-7-11.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:881",
+      "name": "TikTok",
+      "outputPath": "public/figma/exported/tiktok.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:883",
+      "name": "Group - 8 / 11",
+      "outputPath": "public/figma/exported/group-8-11.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:885",
+      "name": "YouTube Music",
+      "outputPath": "public/figma/exported/youtube-music.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:887",
+      "name": "Group - 9 / 11",
+      "outputPath": "public/figma/exported/group-9-11.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:889",
+      "name": "YouTube",
+      "outputPath": "public/figma/exported/youtube.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:915",
+      "name": "KKBOX",
+      "outputPath": "public/figma/exported/kkbox.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:919",
+      "name": "Joox",
+      "outputPath": "public/figma/exported/joox.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:923",
+      "name": "Zing MP3",
+      "outputPath": "public/figma/exported/zing-mp3.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:927",
+      "name": "TME (Tencent Music Entertainment)",
+      "outputPath": "public/figma/exported/tme-tencent-music-entertainment.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:931",
+      "name": "Tidal",
+      "outputPath": "public/figma/exported/tidal.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:935",
+      "name": "NetEase Cloud Music",
+      "outputPath": "public/figma/exported/netease-cloud-music.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:963",
+      "name": "imusica",
+      "outputPath": "public/figma/exported/imusica.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:967",
+      "name": "JioSaavn",
+      "outputPath": "public/figma/exported/jiosaavn.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:971",
+      "name": "LINE Music",
+      "outputPath": "public/figma/exported/line-music.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:975",
+      "name": "Trebel",
+      "outputPath": "public/figma/exported/trebel.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:979",
+      "name": "Canva",
+      "outputPath": "public/figma/exported/canva.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:983",
+      "name": "melon",
+      "outputPath": "public/figma/exported/melon.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1009",
+      "name": "adaptr",
+      "outputPath": "public/figma/exported/adaptr.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1013",
+      "name": "Twitch",
+      "outputPath": "public/figma/exported/twitch.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1017",
+      "name": "SoundTrack Your Brand",
+      "outputPath": "public/figma/exported/soundtrack-your-brand.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1021",
+      "name": "PELOTON",
+      "outputPath": "public/figma/exported/peloton.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1025",
+      "name": "Napster",
+      "outputPath": "public/figma/exported/napster.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1029",
+      "name": "MIXCLOUD",
+      "outputPath": "public/figma/exported/mixcloud.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1062",
+      "name": "SMORZ-ALWAYS-SOME-MORE-450x450.png",
+      "outputPath": "public/figma/exported/smorz-always-some-more-450x450.png.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1063",
+      "name": "Paragraph+Background",
+      "outputPath": "public/figma/exported/paragraphbackground.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1125",
+      "name": "Background+Shadow",
+      "outputPath": "public/figma/exported/backgroundshadow.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1244",
+      "name": "Nav - Menu \u2192 List",
+      "outputPath": "public/figma/exported/nav-menu-list.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1282",
+      "name": "Nav - Menu",
+      "outputPath": "public/figma/exported/nav-menu.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1330",
+      "name": "Nav",
+      "outputPath": "public/figma/exported/nav.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1358",
+      "name": "About US",
+      "outputPath": "public/figma/exported/about-us.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1394",
+      "name": "Fieldset",
+      "outputPath": "public/figma/exported/fieldset.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1412",
+      "name": "Progressbar",
+      "outputPath": "public/figma/exported/progressbar.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1454",
+      "name": "hobbies1.png",
+      "outputPath": "public/figma/exported/hobbies1.png.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1462",
+      "name": "hobbies2.png",
+      "outputPath": "public/figma/exported/hobbies2.png.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1470",
+      "name": "hobbies3.png",
+      "outputPath": "public/figma/exported/hobbies3.png.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1499",
+      "name": "clients.png",
+      "outputPath": "public/figma/exported/clients.png.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1566",
+      "name": "Horizontal Divider",
+      "outputPath": "public/figma/exported/horizontal-divider.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1694",
+      "name": "icon-3.svg",
+      "outputPath": "public/figma/exported/icon-3.svg.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1695",
+      "name": "icon-3.svg fill",
+      "outputPath": "public/figma/exported/icon-3.svg-fill.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1706",
+      "name": "icon-2.svg",
+      "outputPath": "public/figma/exported/icon-2.svg.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1707",
+      "name": "icon-2.svg fill",
+      "outputPath": "public/figma/exported/icon-2.svg-fill.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1718",
+      "name": "icon-1-1.svg",
+      "outputPath": "public/figma/exported/icon-1-1.svg.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:1719",
+      "name": "icon-1-1.svg fill",
+      "outputPath": "public/figma/exported/icon-1-1.svg-fill.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:23919",
+      "name": "mdi:location",
+      "outputPath": "public/figma/exported/mdi-location.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:24066",
+      "name": "Career",
+      "outputPath": "public/figma/exported/career.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:24262",
+      "name": "Career Form",
+      "outputPath": "public/figma/exported/career-form.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:24283",
+      "name": "euphoriamedia_footer_divider_straight_apply-1.png",
+      "outputPath": "public/figma/exported/euphoriamedia_footer_divider_straight_apply-1.png.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:24288",
+      "name": "Form",
+      "outputPath": "public/figma/exported/form.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:24291",
+      "name": "Label",
+      "outputPath": "public/figma/exported/label.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:24294",
+      "name": "Input",
+      "outputPath": "public/figma/exported/input.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:24303",
+      "name": "Options",
+      "outputPath": "public/figma/exported/options.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:24376",
+      "name": "Textarea",
+      "outputPath": "public/figma/exported/textarea.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:24561",
+      "name": "Music Distribution",
+      "outputPath": "public/figma/exported/music-distribution.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:24584",
+      "name": "section_break.png",
+      "outputPath": "public/figma/exported/section_break.png.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:24591",
+      "name": "Easy upload with user-friendly dashboard",
+      "outputPath": "public/figma/exported/easy-upload-with-user-friendly-dashboard.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:24631",
+      "name": "Schedule Track Release",
+      "outputPath": "public/figma/exported/schedule-track-release.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:24643",
+      "name": "music_distribution_1.png",
+      "outputPath": "public/figma/exported/music_distribution_1.png.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:25123",
+      "name": "Rights Management",
+      "outputPath": "public/figma/exported/rights-management.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:25131",
+      "name": "Rights Management of Digital Assets",
+      "outputPath": "public/figma/exported/rights-management-of-digital-assets.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:25165",
+      "name": "Claim-Royalties-You-Deserve.png",
+      "outputPath": "public/figma/exported/claim-royalties-you-deserve.png.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:25177",
+      "name": "Copyright Claim of Digital Assets",
+      "outputPath": "public/figma/exported/copyright-claim-of-digital-assets.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:25207",
+      "name": "Paragraph",
+      "outputPath": "public/figma/exported/paragraph.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:25215",
+      "name": "Team Expertise of Rights Management",
+      "outputPath": "public/figma/exported/team-expertise-of-rights-management.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:25414",
+      "name": "Music Promotion",
+      "outputPath": "public/figma/exported/music-promotion.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:25461",
+      "name": "Fanlink Sample",
+      "outputPath": "public/figma/exported/fanlink-sample.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:25464",
+      "name": "Iphone 15",
+      "outputPath": "public/figma/exported/iphone-15.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:25465",
+      "name": "Screen (to update)",
+      "outputPath": "public/figma/exported/screen-to-update.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:25468",
+      "name": "Native / Home Indicator",
+      "outputPath": "public/figma/exported/native-home-indicator.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:25509",
+      "name": "Expertise of Music Marketing",
+      "outputPath": "public/figma/exported/expertise-of-music-marketing.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:25679",
+      "name": "Data Analytics & Reporting",
+      "outputPath": "public/figma/exported/data-analytics-and-reporting.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:25687",
+      "name": "Data Analytics, Reporting, Royalties",
+      "outputPath": "public/figma/exported/data-analytics-reporting-royalties.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:25718",
+      "name": "Music Data Track",
+      "outputPath": "public/figma/exported/music-data-track.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:25730",
+      "name": "Data-Analytics-Reporting2.png",
+      "outputPath": "public/figma/exported/data-analytics-reporting2.png.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:25971",
+      "name": "Music Publishing",
+      "outputPath": "public/figma/exported/music-publishing.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:25979",
+      "name": "Music Publishing Administration Services",
+      "outputPath": "public/figma/exported/music-publishing-administration-services.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:26009",
+      "name": "Recording Royalty vs Publishing Royalty",
+      "outputPath": "public/figma/exported/recording-royalty-vs-publishing-royalty.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:26058",
+      "name": "Back-claim of Royalties",
+      "outputPath": "public/figma/exported/back-claim-of-royalties.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:26274",
+      "name": "Music Investment",
+      "outputPath": "public/figma/exported/music-investment.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:26282",
+      "name": "Investment in Music, Labels, Artists",
+      "outputPath": "public/figma/exported/investment-in-music-labels-artists.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:26313",
+      "name": "Music-Investment1.png",
+      "outputPath": "public/figma/exported/music-investment1.png.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:26325",
+      "name": "music_investment2.png",
+      "outputPath": "public/figma/exported/music_investment2.png.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:26372",
+      "name": "music_investment3.png",
+      "outputPath": "public/figma/exported/music_investment3.png.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:26541",
+      "name": "CMS",
+      "outputPath": "public/figma/exported/cms.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:26549",
+      "name": "YouTube Multi-Channel Network (MCN)",
+      "outputPath": "public/figma/exported/youtube-multi-channel-network-mcn.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:26580",
+      "name": "Video Copyright Management",
+      "outputPath": "public/figma/exported/video-copyright-management.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:26592",
+      "name": "Audio Library",
+      "outputPath": "public/figma/exported/audio-library.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:26627",
+      "name": "Cross Channel Collaboration",
+      "outputPath": "public/figma/exported/cross-channel-collaboration.png",
+      "format": "PNG",
+      "scale": 2
+    },
+    {
+      "nodeId": "0:26645",
+      "name": "SVG",
+      "outputPath": "public/figma/exported/svg.png",
+      "format": "PNG",
+      "scale": 2
+    }
+  ]
+}
