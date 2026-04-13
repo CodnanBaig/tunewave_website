@@ -10,6 +10,7 @@ import {
   MusicPromotionGlobalSection,
 } from "@/components/music-promotion/music-promotion-sections";
 import { MusicPromotionHero } from "@/components/music-promotion/music-promotion-hero";
+import { RevealSection } from "@/components/site/motion-effects";
 import { SiteFooter } from "@/components/site/site-footer";
 import { SiteHeader } from "@/components/site/site-header";
 
@@ -24,16 +25,16 @@ export default function MusicPromotionPage() {
     <div className="min-h-screen">
       <SiteHeader />
       <main>
-        <MusicPromotionHero />
+        <RevealSection delay={0.02}><MusicPromotionHero /></RevealSection>
         <div className="relative bg-white">
           <SectionWave />
-          <MusicPromotionAmplifySection />
+          <RevealSection delay={0.04}><MusicPromotionAmplifySection /></RevealSection>
           <MusicDistributionSectionDivider />
-          <MusicPromotionFanlinkSection />
+          <RevealSection delay={0.06}><MusicPromotionFanlinkSection /></RevealSection>
           <MusicDistributionSectionDivider />
-          <MusicPromotionGlobalSection />
-          <PlatformsSection leadIn="figma-bridge" />
-          <CtaSection />
+          <RevealSection delay={0.08}><MusicPromotionGlobalSection /></RevealSection>
+          <RevealSection delay={0.1}><PlatformsSection leadIn="figma-bridge" /></RevealSection>
+          <RevealSection delay={0.12}><CtaSection /></RevealSection>
         </div>
       </main>
       <div className="bg-[linear-gradient(90deg,var(--color-tw-surface-left),var(--color-tw-surface-right))] text-white">

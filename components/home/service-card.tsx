@@ -24,45 +24,43 @@ export function ServiceCard({
   tone = "teal",
   imageTop = 20,
   titleWidth = 140,
-  arrowLeft = 336,
 }: ServiceCardProps) {
   return (
     <Link
       href={href}
       className={cn(
-        "group relative block h-[308px] w-[393px] transition-transform duration-200 hover:-translate-y-0.5",
+        "group relative mx-auto block w-full max-w-[393px] transition-transform duration-200 hover:-translate-y-0.5",
         "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white/80"
       )}
     >
       <div
         className={cn(
-          "absolute left-[6px] top-[13px] h-[295px] w-[387px] rounded-[22px]",
+          "absolute left-[6px] right-[6px] top-[13px] h-[295px] rounded-[22px]",
           tone === "green" ? "bg-[#15a79f]" : "bg-[#13a89e]"
         )}
         aria-hidden
       />
-      <div className="relative z-[1] h-[295px] w-[387px] rounded-[18px] bg-white">
+      <div className="relative z-[1] mx-auto h-[295px] w-[calc(100%-12px)] max-w-[387px] rounded-[18px] bg-white">
         <div className="relative h-[210px]">
           <Image
             src={image}
             alt=""
             width={width}
             height={height}
-            className="absolute left-1/2 h-auto w-auto -translate-x-1/2 object-contain"
+            className="absolute left-1/2 h-auto w-auto max-w-[min(100%,190px)] -translate-x-1/2 object-contain"
             style={{ top: `${imageTop}px` }}
           />
         </div>
         <h3
-          className="mx-auto text-center text-2xl font-semibold leading-[28.8px] text-[#13a89e]"
-          style={{ width: `${titleWidth}px` }}
+          className="mx-auto max-w-full px-2 text-center text-2xl font-semibold leading-[28.8px] text-[#13a89e] sm:px-0"
+          style={{ maxWidth: titleWidth }}
         >
           {title[0]}
           <br />
           {title[1]}
         </h3>
         <svg
-          className="absolute top-64"
-          style={{ left: `${arrowLeft}px` }}
+          className="absolute bottom-8 right-4 md:bottom-10 md:right-5"
           width="25"
           height="23"
           viewBox="0 0 25 23"

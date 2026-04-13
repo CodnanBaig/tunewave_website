@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import { CareerPageSection } from "@/components/career/career-page-section";
 import { AboutPageBackground } from "@/components/about/about-page-background";
+import { RevealSection } from "@/components/site/motion-effects";
 import { SiteFooter } from "@/components/site/site-footer";
 import { SiteHeader } from "@/components/site/site-header";
 
@@ -17,7 +18,7 @@ export default function CareerPage() {
       <AboutPageBackground />
       <SiteHeader />
       <main>
-        <CareerPageSection />
+        <RevealSection delay={0.04}><CareerPageSection /></RevealSection>
       </main>
       <SiteFooter />
     </div>

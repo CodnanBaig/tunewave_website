@@ -48,7 +48,7 @@ export function PlatformsSection({
         )}
       >
         <div className="mb-10 mt-8 text-center md:mb-16 md:mt-12">
-          <h2 className="figma-display text-6xl leading-none text-white md:text-[80px] md:leading-[80px]">
+          <h2 className="figma-display px-2 text-4xl leading-tight text-white sm:text-5xl sm:leading-none md:text-6xl md:leading-none lg:text-[80px] lg:leading-[80px]">
             Music Distribution Platforms
           </h2>
         </div>

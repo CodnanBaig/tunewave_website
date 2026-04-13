@@ -8,7 +8,7 @@ export function ServicesSection() {
       <SectionWave />
       <div className="mx-auto max-w-[1300px]">
         <div className="mb-14 mt-8 text-center md:mb-20 md:mt-12">
-          <h2 className="figma-display text-[64px] leading-[64px] text-white md:text-[80px] md:leading-[80px]">
+          <h2 className="figma-display px-2 text-4xl leading-tight text-white sm:text-5xl md:text-[64px] md:leading-[64px] lg:text-[80px] lg:leading-[80px]">
             What we do
           </h2>
           <p className="mt-[14px] text-xl font-medium leading-[28.8px] text-white md:text-2xl">

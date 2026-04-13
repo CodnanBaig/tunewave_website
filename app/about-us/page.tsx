@@ -7,6 +7,7 @@ import { AboutHero } from "@/components/about/about-hero";
 import { AboutLocationsSection } from "@/components/about/about-locations-section";
 import { AboutProfileSection } from "@/components/about/about-profile-section";
 import { CtaSection } from "@/components/home/cta-section";
+import { RevealSection } from "@/components/site/motion-effects";
 import { SiteFooter } from "@/components/site/site-footer";
 import { SiteHeader } from "@/components/site/site-header";
 
@@ -22,12 +23,12 @@ export default function AboutUsPage() {
       <AboutPageBackground />
       <SiteHeader />
       <main>
-        <AboutHero/>
-        <AboutProfileSection />
-        <AboutBrandSection />
-        <AboutCulturesSection />
-        <AboutLocationsSection />
-        <CtaSection />
+        <RevealSection delay={0.02}><AboutHero /></RevealSection>
+        <RevealSection delay={0.04}><AboutProfileSection /></RevealSection>
+        <RevealSection delay={0.06}><AboutBrandSection /></RevealSection>
+        <RevealSection delay={0.08}><AboutCulturesSection /></RevealSection>
+        <RevealSection delay={0.1}><AboutLocationsSection /></RevealSection>
+        <RevealSection delay={0.12}><CtaSection /></RevealSection>
       </main>
       <SiteFooter />
     </div>

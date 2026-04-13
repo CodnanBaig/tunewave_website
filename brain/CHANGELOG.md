@@ -1,5 +1,89 @@
 # Changelog
 
+## TW-2026-04-13-114 — Footer links all routed to valid destinations
+
+**Change**
+
+- `components/site/site-footer.tsx`:
+  - Social icons now route to valid destinations (`/about-us#cultures`, `/about-us#brand-assets`, `/music-promotion`, `/about/career`, `mailto:demo@tunewave.com`).
+  - Service footer links now map all seven labels to their real service pages (no `#services` fallback for known items).
+  - Bottom nav links updated: `Home` -> `/`, `Login` -> `/about/career/apply`, `Contact US` -> `/about/career/apply`.
+- Added `app/blog/page.tsx` so `Blog` link in footer About column resolves to a real route.
+
+**Verification**
+
+- `pnpm lint` and `pnpm build` pass; route list includes `/blog`.
+
+## TW-2026-04-13-113 — Framer Motion rollout: section reveals + hero parallax
+
+**Change**
+
+- Added `framer-motion` dependency (`12.38.0`).
+- Added `components/site/motion-effects.tsx`:
+  - `RevealSection` (while-in-view fade/translate with stagger delay support)
+  - `ParallaxY` (scroll-driven Y transform for image assets)
+  - both honor `prefers-reduced-motion`.
+- `HeroSection` now uses parallax layers for banner blur and all three hero artist assets, plus reveal timing for title and copy/CTA cluster.
+- `ServiceHero` now animates with parallax on the hero artwork and reveal on title/subtitle copy.
+- Route-level section reveal wrappers applied across all pages (`/`, service routes, `/about-us`, `/about/career`, `/about/career/apply`) via `RevealSection` around each major section block.
+
+**Verification**
+
+- `pnpm lint` and `pnpm build` pass.
+
+## TW-2026-04-13-112 — Motion: route enter, mobile overlay transitions, easing token
+
+**Change**
+
+- `app/globals.css`: `@keyframes tw-site-page-enter` (subtle slide + near-full opacity), `.tw-site-page-enter` utility, `.tw-ease-brand` cubic-bezier helper, `prefers-reduced-motion` clears page animation.
+- `app/template.tsx`: wraps segment children in `.tw-site-page-enter` so each client navigation runs the enter animation (template re-mounts per Next.js App Router).
+- `SiteHeader`: mobile sheet uses always-mounted backdrop + panel with `opacity` / `translate-x` transitions; fullscreen menu uses `opacity` + `translate-y` + light `scale`; `inert` + `aria-*` when closed; hamburger and nav links get `tw-ease-brand` / `duration-200` / `active:scale-95` with `motion-reduce` overrides.
+
+## TW-2026-04-13-111 — Mobile nav default: full-screen gradient
+
+**Change**
+
+- `mobileNavPresentation` set to `"fullscreen"` (was `"sheet"`). Set back to `"sheet"` in `components/site/site-header.tsx` for the white drawer.
+
+## TW-2026-04-13-110 — Mobile nav: optional full-screen gradient menu
+
+**Change**
+
+- `components/site/site-header.tsx`: second mobile UI — **`fullscreen`** — full-viewport diagonal brand gradient, white typography, large tap rows, frosted close control, section labels in caps. Original **`sheet`** (white right drawer) remains the default via `mobileNavPresentation` (`"sheet"` | `"fullscreen"`). Exported `MobileNavPresentation` type and `mobileNavPresentation` constant for a one-line switch.
+
+## TW-2026-04-13-109 — Mobile drawer: fix link text color (contrast)
+
+**Change**
+
+- `SiteHeader` mobile menu: `body` uses white text and `a { color: inherit }`, so drawer links inherited white and looked “white on light blue” when active. Drawer panel now sets `text-tw-copy-blue`; links use `!text-tw-copy-blue` (inactive) and active state `!text-[#15427b]` on `bg-[#dbeafe]` with a light ring. Section labels use `!text-[#3165d6]/75`; menu title, close, and hamburger use `!text-tw-copy-blue` where needed.
+
+## TW-2026-04-13-108 — Responsive layout: mobile nav, fluid service cards, section headings
+
+**Change**
+
+- **`SiteHeader`**: Below `xl` (1280px), show logo + Login + menu button; slide-over panel lists Home, What we do links, and About links (Escape closes; backdrop tap closes). Full desktop grid + dropdowns unchanged from `xl` and up. Removed `useEffect` that closed the menu on `pathname` (lint rule); all in-panel navigation still closes via `onClick`.
+- **`app/layout.tsx`**: `body` gets `overflow-x-hidden` to avoid stray horizontal scroll.
+- **`ServiceCard`**: `max-w-[393px] w-full` layout, fluid inner white card, arrow anchored bottom-right on small screens; optional `arrowLeft` retained on props for data compatibility.
+- **Home sections**: Smaller display headings on narrow viewports for hero title, What we do, Why, Platforms, Partners, FAQ (`text-4xl` / `sm:text-5xl` scaling up to prior Figma sizes at `md`/`lg`).
+
+**Verification**
+
+- `pnpm lint` and `pnpm build` pass.
+
+## TW-2026-04-13-107 — Shared `ServiceHero` + `RelatedFaqSection`
+
+**Change**
+
+- Added `components/site/service-hero.tsx`: single 470px gradient + art + title/subtitle layout; `titleVariant` `default` | `longTitle` for Analytics & Reporting typography.
+- Added `components/site/related-faq-section.tsx`: shared “Related FAQ” accordion (compact section divider, items from props); `triggerTextLeft` (default `true`; Music Distribution passes `false`).
+- Refactored seven `*-hero.tsx` service wrappers to compose `ServiceHero` with Figma notes and asset paths unchanged.
+- Five service routes now import `RelatedFaqSection` with FAQ arrays from `lib/*-content`; removed duplicated `*-faq.tsx` files under feature folders.
+- Home `FaqSection` (gradient FAQ) unchanged.
+
+**Verification**
+
+- `pnpm lint` and `pnpm build` pass.
+
 ## TW-2026-04-10-106 — ESLint: career apply form, CTA copy, section wave
 
 **Change**

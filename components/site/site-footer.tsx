@@ -7,7 +7,7 @@ import { footerAboutLinks, footerServices } from "@/lib/home-content";
 const social = [
   {
     label: "Instagram",
-    href: "#home",
+    href: "/about-us#cultures",
     icon: (
       <svg viewBox="0 0 22 22" width="25" height="25" className="shrink-0" aria-hidden>
         <path
@@ -19,7 +19,7 @@ const social = [
   },
   {
     label: "Facebook",
-    href: "#home",
+    href: "/about-us#brand-assets",
     icon: (
       <svg viewBox="0 0 24 24" width="25" height="25" className="shrink-0" aria-hidden>
         <path
@@ -31,7 +31,7 @@ const social = [
   },
   {
     label: "YouTube",
-    href: "#home",
+    href: "/music-promotion",
     icon: (
       <svg viewBox="0 0 24 24" width="25" height="25" className="shrink-0" aria-hidden>
         <path
@@ -43,7 +43,7 @@ const social = [
   },
   {
     label: "LinkedIn",
-    href: "#home",
+    href: "/about/career",
     icon: (
       <svg viewBox="0 0 24 24" width="25" height="25" className="shrink-0" aria-hidden>
         <path
@@ -55,7 +55,7 @@ const social = [
   },
   {
     label: "Email",
-    href: "#home",
+    href: "mailto:demo@tunewave.com",
     icon: (
       <svg viewBox="0 0 25 19" width="25" height="25" className="shrink-0" aria-hidden>
         <path
@@ -82,8 +82,12 @@ function SocialIconLink({ href, label, icon }: { href: string; label: string; ic
 function serviceHref(item: string) {
   if (item === "Music Distribution") return "/music-distribution";
   if (item === "Rights Management") return "/rights-management";
+  if (item === "Music Promotion") return "/music-promotion";
+  if (item === "Analytics & Reporting") return "/analytics-reporting";
   if (item === "Music Publishing") return "/music-publishing";
-  return "#services";
+  if (item === "Music Investment") return "/music-investment";
+  if (item === "CMS Services") return "/cms-services";
+  return "/";
 }
 
 export function SiteFooter() {
@@ -138,7 +142,7 @@ export function SiteFooter() {
 
       <div className="mx-auto mt-12 max-w-[1100px] flex flex-col gap-4 border-t border-white/15 pt-8 text-center text-sm text-[rgb(255_255_255/0.75)] md:flex-row md:items-center md:justify-between md:text-left">
         <nav className="flex flex-wrap justify-center gap-x-6 gap-y-2 md:justify-start" aria-label="Footer navigation">
-          <Link href="#home" className="hover:text-white">
+          <Link href="/" className="hover:text-white">
             Home
           </Link>
           <Link href="/about-us" className="hover:text-white">
@@ -147,10 +151,10 @@ export function SiteFooter() {
           <Link href="/about/career" className="hover:text-white">
             Career
           </Link>
-          <Link href="#login" className="hover:text-white">
+          <Link href="/about/career/apply" className="hover:text-white">
             Login
           </Link>
-          <Link href="/apply-now" className="hover:text-white">
+          <Link href="/about/career/apply" className="hover:text-white">
             Contact US
           </Link>
         </nav>

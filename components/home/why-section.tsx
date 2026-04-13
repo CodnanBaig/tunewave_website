@@ -20,7 +20,9 @@ export function WhySection() {
         </div>
 
         <div className="mt-8 md:mt-12">
-          <h2 className="figma-display text-6xl leading-none text-white md:text-7xl">Why TuneWave?</h2>
+          <h2 className="figma-display text-4xl leading-tight text-white sm:text-5xl md:text-6xl md:leading-none lg:text-7xl">
+            Why TuneWave?
+          </h2>
           <p className="mt-3 text-lg font-medium text-white/90">We fulfill your every need.</p>
 
           <div className="mt-8 grid gap-x-8 gap-y-6 sm:grid-cols-2">

@@ -9,10 +9,12 @@ import {
   RightsManagementCopyrightSection,
   RightsManagementExpertsSection,
 } from "@/components/rights-management/rights-management-sections";
-import { RightsManagementFaq } from "@/components/rights-management/rights-management-faq";
 import { RightsManagementHero } from "@/components/rights-management/rights-management-hero";
+import { RelatedFaqSection } from "@/components/site/related-faq-section";
+import { RevealSection } from "@/components/site/motion-effects";
 import { SiteFooter } from "@/components/site/site-footer";
 import { SiteHeader } from "@/components/site/site-header";
+import { rightsManagementFaqs } from "@/lib/rights-management-content";
 
 export const metadata: Metadata = {
   title: "Rights Management",
@@ -25,17 +27,17 @@ export default function RightsManagementPage() {
     <div className="min-h-screen">
       <SiteHeader />
       <main>
-        <RightsManagementHero />
+        <RevealSection delay={0.02}><RightsManagementHero /></RevealSection>
         <div className="relative bg-white">
           <SectionWave />
-          <RightsManagementClaimSection />
+          <RevealSection delay={0.04}><RightsManagementClaimSection /></RevealSection>
           <MusicDistributionSectionDivider />
-          <RightsManagementCopyrightSection />
+          <RevealSection delay={0.06}><RightsManagementCopyrightSection /></RevealSection>
           <MusicDistributionSectionDivider />
-          <RightsManagementExpertsSection />
-          <RightsManagementFaq />
-          <PlatformsSection leadIn="figma-bridge" />
-          <CtaSection />
+          <RevealSection delay={0.08}><RightsManagementExpertsSection /></RevealSection>
+          <RevealSection delay={0.1}><RelatedFaqSection items={rightsManagementFaqs} /></RevealSection>
+          <RevealSection delay={0.12}><PlatformsSection leadIn="figma-bridge" /></RevealSection>
+          <RevealSection delay={0.14}><CtaSection /></RevealSection>
         </div>
       </main>
       <div className="bg-[linear-gradient(90deg,var(--color-tw-surface-left),var(--color-tw-surface-right))] text-white">

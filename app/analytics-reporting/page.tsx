@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 
-import { AnalyticsReportingFaq } from "@/components/analytics-reporting/analytics-reporting-faq";
 import { AnalyticsReportingHero } from "@/components/analytics-reporting/analytics-reporting-hero";
 import {
   AnalyticsReportingRoyaltiesSection,
@@ -11,8 +10,11 @@ import { CtaSection } from "@/components/home/cta-section";
 import { PlatformsSection } from "@/components/home/platforms-section";
 import { SectionWave } from "@/components/home/section-wave";
 import { MusicDistributionSectionDivider } from "@/components/music-distribution/music-distribution-section-divider";
+import { RelatedFaqSection } from "@/components/site/related-faq-section";
+import { RevealSection } from "@/components/site/motion-effects";
 import { SiteFooter } from "@/components/site/site-footer";
 import { SiteHeader } from "@/components/site/site-header";
+import { analyticsReportingFaqs } from "@/lib/analytics-reporting-content";
 
 export const metadata: Metadata = {
   title: "Analytics & Reporting",
@@ -25,17 +27,18 @@ export default function AnalyticsReportingPage() {
     <div className="min-h-screen">
       <SiteHeader />
       <main>
-        <AnalyticsReportingHero />
+        <RevealSection delay={0.02}><AnalyticsReportingHero /></RevealSection>
         <div className="relative bg-white">
           <SectionWave />
-          <AnalyticsReportingTrackSection />
+          <RevealSection delay={0.04}><AnalyticsReportingTrackSection /></RevealSection>
           <MusicDistributionSectionDivider />
-          <AnalyticsReportingRoyaltiesSection />
+          <RevealSection delay={0.06}><AnalyticsReportingRoyaltiesSection /></RevealSection>
           <MusicDistributionSectionDivider />
-          <AnalyticsReportingSplitSection />
-          <AnalyticsReportingFaq />
-          <PlatformsSection leadIn="figma-bridge" />
-          <CtaSection />
+          <RevealSection delay={0.08}><AnalyticsReportingSplitSection /></RevealSection>
+          {/* Figma `0:25773` — Related FAQ */}
+          <RevealSection delay={0.1}><RelatedFaqSection items={analyticsReportingFaqs} /></RevealSection>
+          <RevealSection delay={0.12}><PlatformsSection leadIn="figma-bridge" /></RevealSection>
+          <RevealSection delay={0.14}><CtaSection /></RevealSection>
         </div>
       </main>
       <div className="bg-[linear-gradient(90deg,var(--color-tw-surface-left),var(--color-tw-surface-right))] text-white">

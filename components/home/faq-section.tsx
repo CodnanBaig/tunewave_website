@@ -19,7 +19,9 @@ export function FaqSection() {
       <SectionWave />
       <div className="mx-auto max-w-[800px]">
         <div className="mb-10 mt-8 text-center md:mb-12 md:mt-12">
-          <h2 className="figma-display text-6xl leading-none text-white md:text-7xl">FAQ</h2>
+          <h2 className="figma-display text-4xl leading-tight text-white sm:text-5xl md:text-6xl md:leading-none lg:text-7xl">
+            FAQ
+          </h2>
         </div>
 
         <Accordion

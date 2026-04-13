@@ -10,6 +10,7 @@ import {
   MusicInvestmentPartnershipsSection,
   MusicInvestmentUnderstandSection,
 } from "@/components/music-investment/music-investment-sections";
+import { RevealSection } from "@/components/site/motion-effects";
 import { SiteFooter } from "@/components/site/site-footer";
 import { SiteHeader } from "@/components/site/site-header";
 
@@ -24,16 +25,16 @@ export default function MusicInvestmentPage() {
     <div className="min-h-screen">
       <SiteHeader />
       <main>
-        <MusicInvestmentHero />
+        <RevealSection delay={0.02}><MusicInvestmentHero /></RevealSection>
         <div className="relative bg-white">
           <SectionWave />
-          <MusicInvestmentUnderstandSection />
+          <RevealSection delay={0.04}><MusicInvestmentUnderstandSection /></RevealSection>
           <MusicDistributionSectionDivider />
-          <MusicInvestmentCreativeSection />
+          <RevealSection delay={0.06}><MusicInvestmentCreativeSection /></RevealSection>
           <MusicDistributionSectionDivider />
-          <MusicInvestmentPartnershipsSection />
-          <PlatformsSection leadIn="figma-bridge" />
-          <CtaSection />
+          <RevealSection delay={0.08}><MusicInvestmentPartnershipsSection /></RevealSection>
+          <RevealSection delay={0.1}><PlatformsSection leadIn="figma-bridge" /></RevealSection>
+          <RevealSection delay={0.12}><CtaSection /></RevealSection>
         </div>
       </main>
       <div className="bg-[linear-gradient(90deg,var(--color-tw-surface-left),var(--color-tw-surface-right))] text-white">
