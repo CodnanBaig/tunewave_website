@@ -123,12 +123,5 @@ export const aboutLocations = [
     lines: ["Ops: 209, 2nd Floor, Ram's Enclave, Erragadda, Hyderabad - 500038"],
     email: "support@tunewave.in",
   },
-  {
-    title: "VSKR TUNEWAVE MUSIC LLP",
-    lines: [
-      "Address:",
-      "602, Chaitanya CHS LTD, Near Ram Mandir Signal, Goregaon West, Mumbai – 400104",
-    ],
-    email: "support@tunewave.in",
-  },
+  
 ] as const;

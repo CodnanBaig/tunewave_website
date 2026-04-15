@@ -31,7 +31,7 @@ export function FaqSection() {
         >
           {faqs.map((faq) => (
             <AccordionItem key={faq.question} value={faq.question} className="border-0">
-              <AccordionTrigger className="text-left text-base font-semibold text-white hover:no-underline md:text-lg">
+              <AccordionTrigger className="text-left text-base font-semibold text-white **:data-[slot=accordion-trigger-icon]:text-white hover:no-underline md:text-lg">
                 {faq.question}
               </AccordionTrigger>
               <AccordionContent className="text-[rgb(255_255_255/0.85)] pb-4 text-sm leading-relaxed md:text-base">

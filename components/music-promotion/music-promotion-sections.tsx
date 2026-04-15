@@ -11,7 +11,8 @@ const heading = "text-[28px] font-semibold leading-10 text-tw-copy-blue md:text-
 const body = "text-[17px] font-normal leading-[25px] text-tw-copy-blue";
 
 const IMG_AMPLIFY = "/figma/music-promotion/section-amplify.webp";
-const IMG_FANLINK = "/figma/music-promotion/section-fanlink.webp";
+/** Fanlink band — phone mockup on black (Figma export). */
+const IMG_FANLINK = "/figma/music-promotion/Container.png";
 const IMG_GLOBAL = "/figma/music-promotion/section-global-expertise.webp";
 
 /** Copy left, image right. */
@@ -44,18 +45,19 @@ export function MusicPromotionAmplifySection() {
   );
 }
 
-/** Image left, copy right. */
+/** `public/figma/music-promotion/Container.png` — left column on md+, copy right. */
 export function MusicPromotionFanlinkSection() {
   return (
     <section className="px-5 py-2 md:py-4">
       <div className="mx-auto grid max-w-[1100px] gap-10 md:grid-cols-2 md:items-center md:gap-10">
-        <div className="order-2 flex justify-center md:order-1 md:justify-start">
+        {/* First in DOM = grid col 1 = left; order swaps on small screens so copy stacks first */}
+        <div className="order-2 flex justify-center md:order-none md:justify-start">
           <div className="w-full max-w-[540px] px-2.5">
             <Image
               src={IMG_FANLINK}
               alt=""
-              width={1080}
-              height={540}
+              width={614}
+              height={752}
               className="h-auto w-full object-contain"
               sizes="(max-width:768px) 100vw, 540px"
             />
@@ -63,7 +65,7 @@ export function MusicPromotionFanlinkSection() {
         </div>
         <div
           className={cn(
-            "order-1 min-w-0 space-y-[30px] px-2.5 text-center md:order-2 md:text-left",
+            "order-1 min-w-0 space-y-[30px] px-2.5 text-center md:order-none md:text-left",
             body
           )}
         >

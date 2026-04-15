@@ -1,5 +1,150 @@
 # Changelog
 
+## TW-2026-04-15-130 — Git remote: `github` → CodnanBaig/tunewave_website
+
+**Change**
+
+- Added Git remote `github` pointing to `https://github.com/CodnanBaig/tunewave_website.git` and ran `git fetch github` so `github/main` is available locally. Push from this environment requires GitHub HTTPS credentials or SSH; after authenticating, run `git push --force-with-lease github main` if GitHub `main` must match this repo (replaces the previous GitHub history that diverged from `origin` on GitLab).
+
+## TW-2026-04-15-129 — Music Promotion fanlink: `Container.png` left visual
+
+**Change**
+
+- `components/music-promotion/music-promotion-sections.tsx`: `MusicPromotionFanlinkSection` left column uses `public/figma/music-promotion/Container.png` (614×752) instead of `section-fanlink.webp`.
+
+**Verification**
+
+- `pnpm lint` passes.
+
+## TW-2026-04-15-128 — Sticky site header on scroll
+
+**Change**
+
+- `components/site/site-header.tsx`: Root `<header>` uses `sticky top-0` (replacing `relative`) so the Tunewave bar stays pinned to the viewport top while scrolling; `z-20` unchanged.
+
+## TW-2026-04-15-127 — Music Promotion fanlink: image column truly left
+
+**Change**
+
+- `components/music-promotion/music-promotion-sections.tsx`: `MusicPromotionFanlinkSection` used `order-1` on copy and `order-2` on `section-fanlink.webp`, which in CSS Grid places lower order first — so typed copy was in column 1 (left) and the asset in column 2 (right). Switched to `md:order-none` on both so document order applies: image first in the DOM → left column; mobile still stacks copy first via `order-1` / `order-2`.
+
+## TW-2026-04-15-126 — Music Promotion fanlink section: image left, copy only in HTML
+
+**Change**
+
+- `public/figma/music-promotion/section-fanlink.webp`: Cropped raster to remove baked-in headline/body (same copy as the adjacent HTML column), which produced a third “column” of tiny duplicate text between the phone and the real text. Kept the phone illustration and white tail; new size 1320×1504.
+- `components/music-promotion/music-promotion-sections.tsx`: Updated `MusicPromotionFanlinkSection` `Image` width/height to match the cropped asset.
+
+**Verification**
+
+- `pnpm lint` passes.
+
+## TW-2026-04-15-125 — Career job card CTA: mail icon + vertical center
+
+**Change**
+
+- `components/career/career-job-card.tsx`: Replaced arrow with Lucide `Mail` (`size-9`). Job row uses `md:items-center` so the CTA column aligns vertically with the copy; removed `md:pt-2`.
+
+**Verification**
+
+- `pnpm lint` passes.
+
+## TW-2026-04-15-124 — Career job card CTA matches Figma `0:24081`
+
+**Change**
+
+- `components/career/career-job-card.tsx`: Apply Figma **Final CTA** fill as the site brand gradient (`linear-gradient(90deg, tw-surface-left → tw-surface-right)`), keep **90×90** circle / **40px** (`size-10`) arrow per node `0:24081`, drop `shadow-md` on the chip, slightly reduce arrow stroke (`1.75`), add `shrink-0` on the chip.
+
+**Verification**
+
+- `pnpm lint` passes.
+
+## TW-2026-04-15-123 — About hero logo uses Container.png
+
+**Change**
+
+- `components/about/about-hero.tsx`: Hero mark `src` set to `/figma/about/Container.png` (130×118) instead of `/figma/logo-header-chip.webp`.
+
+**Verification**
+
+- `pnpm lint` passes.
+
+## TW-2026-04-15-122 — Related FAQ: larger vertical gap
+
+**Change**
+
+- `components/site/related-faq-section.tsx`: FAQ item spacing `gap-6` → `gap-8`.
+
+## TW-2026-04-15-121 — Related FAQ: vertical spacing between items
+
+**Change**
+
+- `components/site/related-faq-section.tsx`: `Accordion` adds `gap-6` between FAQ items.
+
+**Verification**
+
+- `read_lints` clean.
+
+## TW-2026-04-15-120 — Related FAQ: bottom rule only, no boxed outline
+
+**Change**
+
+- `components/site/related-faq-section.tsx`: Removed per-item `border` wrapper and `gap-[34px]`. Each question row uses `border-x-0 border-t-0 border-b border-[#d5d8dc]` on `AccordionTrigger` so only a horizontal line appears below each question; expanded copy uses `pt-3` under that line.
+
+**Verification**
+
+- `pnpm lint` passes.
+
+## TW-2026-04-15-119 — Related FAQ aligned to Figma `0:25783` (MCP)
+
+**Change**
+
+- `components/site/related-faq-section.tsx`: Per Figma MCP node `0:25783` (Analytics FAQ list), restored each row as a stroked frame `border border-[#d5d8dc]`, `gap-[34px]` between rows (matches y-spacing 51→85→170), container `pb-[34px]`; trigger uses `border-0` (stroke comes from wrapper). Typography unchanged (20/20, 17px chevron, 15×11 padding).
+
+**Verification**
+
+- `pnpm lint` passes.
+
+## TW-2026-04-15-118 — Related FAQ: one line under each question only
+
+**Change**
+
+- `components/site/related-faq-section.tsx`: Removed accordion `border-t` / `border-b` / `divide-y`. Each `AccordionTrigger` now has `border-b border-[#d5d8dc]` so a single rule sits directly under every question row; answers use `pt-3` below that line when expanded.
+
+**Verification**
+
+- `pnpm lint` passes.
+
+## TW-2026-04-15-117 — Related FAQ: horizontal rules instead of boxed rows
+
+**Change**
+
+- `components/site/related-faq-section.tsx`: Removed per-item `border` / `bg-white` wrapper. Accordion uses `border-t border-b` + `divide-y` with `#d5d8dc` so FAQs read as a single list with separators (matches reference: lines above, between, and below items). Cleared default `AccordionItem` bottom border with `not-last:border-b-0` so rules don’t double up with `divide-y`.
+
+**Verification**
+
+- `pnpm lint` passes.
+
+## TW-2026-04-15-116 — Related FAQ trigger matches Figma (Analytics `0:25782`)
+
+**Change**
+
+- `components/site/related-faq-section.tsx`: Accordion triggers aligned to Figma MCP export for node `0:25782` — `items-center`, `rounded-none`, `leading-[20px]` (20/20 title), chevron `17px` via `**:data-[slot=accordion-trigger-icon]:size-[17px]` (overrides shared accordion `size-4`). Applies to all service-page Related FAQ blocks.
+
+**Verification**
+
+- `pnpm lint` passes.
+
+## TW-2026-04-15-115 — Home FAQ accordion chevrons white
+
+**Change**
+
+- `components/home/faq-section.tsx`: set `**:data-[slot=accordion-trigger-icon]:text-white` on `AccordionTrigger` so chevrons match the shared accordion’s icon color override (default `text-muted-foreground` was winning over trigger `text-white`).
+
+**Verification**
+
+- `read_lints` on edited file — clean.
+
 ## TW-2026-04-13-114 — Footer links all routed to valid destinations
 
 **Change**

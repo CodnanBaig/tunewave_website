@@ -144,7 +144,7 @@ export function SiteHeader() {
   );
 
   return (
-    <header className="nav-shell relative z-20 w-full">
+    <header className="nav-shell sticky top-0 z-20 w-full">
       {/* Mobile / tablet: logo, login, menu — desktop nav needs ~1280px horizontal space */}
       <div className="xl:hidden">
         <div className="mx-auto flex max-w-[1280px] items-center justify-between gap-3 px-4 pt-[36px] pb-[14px]">
